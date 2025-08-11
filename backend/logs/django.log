@@ -1,0 +1,408 @@
+INFO 2025-08-10 23:55:42,347 autoreload 53232 27220 Watching for file changes with StatReloader
+INFO 2025-08-10 23:58:03,038 basehttp 53232 14000 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-10 23:58:03,933 basehttp 53232 14000 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+INFO 2025-08-10 23:58:04,563 basehttp 53232 14000 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-10 23:58:04,625 basehttp 53232 43232 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-10 23:58:04,629 basehttp 53232 26860 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-10 23:58:04,635 basehttp 53232 8936 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-10 23:58:04,650 basehttp 53232 1420 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-10 23:58:04,746 basehttp 53232 49780 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-10 23:58:04,747 basehttp 53232 1420 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-08-10 23:58:04,991 log 53232 1420 Not Found: /favicon.ico
+WARNING 2025-08-10 23:58:04,993 basehttp 53232 1420 "GET /favicon.ico HTTP/1.1" 404 3176
+INFO 2025-08-10 23:58:24,425 basehttp 53232 39804 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4341
+WARNING 2025-08-10 23:59:14,758 log 53232 21264 Method Not Allowed: /api/v1/users/register/
+WARNING 2025-08-10 23:59:14,760 basehttp 53232 21264 "GET /api/v1/users/register/ HTTP/1.1" 405 40
+WARNING 2025-08-10 23:59:14,949 log 53232 21264 Not Found: /favicon.ico
+WARNING 2025-08-10 23:59:14,949 basehttp 53232 21264 "GET /favicon.ico HTTP/1.1" 404 3176
+WARNING 2025-08-11 00:01:36,877 log 53232 48872 Method Not Allowed: /api/v1/users/register/
+WARNING 2025-08-11 00:01:36,891 basehttp 53232 48872 "GET /api/v1/users/register/ HTTP/1.1" 405 40
+WARNING 2025-08-11 00:01:37,054 log 53232 48872 Not Found: /favicon.ico
+WARNING 2025-08-11 00:01:37,055 basehttp 53232 48872 "GET /favicon.ico HTTP/1.1" 404 3176
+INFO 2025-08-11 00:02:11,729 autoreload 41024 35100 Watching for file changes with StatReloader
+INFO 2025-08-11 00:05:47,176 autoreload 20024 5912 Watching for file changes with StatReloader
+INFO 2025-08-11 00:13:47,337 autoreload 27084 28336 Watching for file changes with StatReloader
+INFO 2025-08-11 00:27:27,123 autoreload 26740 25660 Watching for file changes with StatReloader
+INFO 2025-08-11 00:28:07,189 basehttp 26740 22216 "OPTIONS /api/v1/users/register/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:28:08,121 basehttp 26740 22216 "POST /api/v1/users/register/ HTTP/1.1" 201 867
+INFO 2025-08-11 00:28:10,849 basehttp 26740 22216 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:28:10,858 basehttp 26740 14264 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:28:10,875 log 26740 14264 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:28:10,876 basehttp 26740 14264 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:28:10,880 log 26740 14264 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:28:10,885 basehttp 26740 14264 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+INFO 2025-08-11 00:28:10,900 basehttp 26740 14264 "OPTIONS /api/v1/users/token/refresh/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:28:10,916 log 26740 14264 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:28:10,918 log 26740 22216 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:28:10,929 basehttp 26740 14264 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:28:10,936 basehttp 26740 22216 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:28:11,136 log 26740 22216 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:28:11,139 log 26740 14264 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:28:11,143 basehttp 26740 22216 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:11,146 basehttp 26740 14264 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:11,153 log 26740 22216 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:28:11,160 log 26740 14264 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:28:11,164 basehttp 26740 22216 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:11,190 basehttp 26740 14264 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:11,527 log 26740 48284 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:28:11,528 basehttp 26740 48284 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:28:11,538 log 26740 48284 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:28:11,541 basehttp 26740 48284 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:28:45,932 basehttp 26740 38144 "OPTIONS /api/v1/users/login/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:28:47,198 basehttp 26740 38144 "POST /api/v1/users/login/ HTTP/1.1" 200 855
+WARNING 2025-08-11 00:28:47,449 log 26740 38144 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:28:47,450 basehttp 26740 38144 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:28:47,461 log 26740 38144 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:28:47,465 log 26740 49092 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:28:47,466 basehttp 26740 38144 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:28:47,466 basehttp 26740 49092 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:28:47,484 log 26740 38144 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:28:47,486 basehttp 26740 38144 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:28:47,578 log 26740 38144 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:28:47,581 log 26740 49092 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:28:47,581 basehttp 26740 38144 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:47,583 basehttp 26740 49092 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:47,589 log 26740 38144 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:28:47,593 log 26740 49092 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:28:47,607 log 26740 18896 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:28:47,609 basehttp 26740 38144 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:47,611 basehttp 26740 49092 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:28:47,612 basehttp 26740 18896 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:28:47,638 log 26740 49092 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:28:47,642 basehttp 26740 49092 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:29:17,985 basehttp 26740 52128 "POST /api/v1/users/login/ HTTP/1.1" 200 855
+WARNING 2025-08-11 00:29:18,225 log 26740 52128 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:29:18,226 basehttp 26740 52128 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:29:18,231 log 26740 52128 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:29:18,232 basehttp 26740 52128 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:29:18,240 log 26740 52128 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:29:18,244 log 26740 25924 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:29:18,244 basehttp 26740 52128 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:29:18,245 basehttp 26740 25924 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:29:18,334 log 26740 25924 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:29:18,339 log 26740 52128 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:29:18,340 basehttp 26740 25924 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:29:18,342 basehttp 26740 52128 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:29:18,345 log 26740 25924 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:29:18,347 log 26740 52128 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:29:18,356 log 26740 47676 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:29:18,356 basehttp 26740 25924 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:29:18,357 basehttp 26740 47676 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:29:18,357 basehttp 26740 52128 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:29:18,372 log 26740 52128 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:29:18,376 basehttp 26740 52128 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:35:53,448 autoreload 520 7536 Watching for file changes with StatReloader
+INFO 2025-08-11 00:36:54,175 basehttp 520 32952 "OPTIONS /api/v1/users/register/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:36:54,434 log 520 32952 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:36:54,435 basehttp 520 32952 "POST /api/v1/users/register/ HTTP/1.1" 400 107
+WARNING 2025-08-11 00:37:31,371 log 520 44120 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:37:31,372 basehttp 520 44120 "POST /api/v1/users/register/ HTTP/1.1" 400 107
+WARNING 2025-08-11 00:37:44,098 log 520 40532 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:37:44,099 basehttp 520 40532 "POST /api/v1/users/register/ HTTP/1.1" 400 58
+WARNING 2025-08-11 00:37:45,514 log 520 40532 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:37:45,515 basehttp 520 40532 "POST /api/v1/users/register/ HTTP/1.1" 400 58
+WARNING 2025-08-11 00:37:46,439 log 520 40532 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:37:46,440 basehttp 520 40532 "POST /api/v1/users/register/ HTTP/1.1" 400 58
+INFO 2025-08-11 00:38:02,212 basehttp 520 21404 "POST /api/v1/users/register/ HTTP/1.1" 201 859
+INFO 2025-08-11 00:38:03,086 basehttp 520 16712 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:38:03,088 basehttp 520 31548 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:38:03,095 log 520 31548 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:38:03,096 basehttp 520 31548 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:38:03,098 log 520 31548 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:38:03,099 basehttp 520 31548 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+INFO 2025-08-11 00:38:03,102 basehttp 520 16712 "OPTIONS /api/v1/users/token/refresh/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:38:03,115 log 520 16712 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:38:03,117 log 520 31548 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:38:03,119 basehttp 520 16712 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:38:03,119 basehttp 520 31548 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:38:03,189 log 520 31548 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:38:03,193 log 520 16712 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:38:03,197 basehttp 520 31548 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:38:03,199 basehttp 520 16712 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:38:03,201 log 520 45608 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:38:03,225 log 520 16712 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:38:03,252 log 520 14460 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:38:03,253 basehttp 520 45608 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:38:03,253 basehttp 520 16712 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:38:03,254 basehttp 520 14460 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:38:03,270 log 520 45608 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:38:03,273 basehttp 520 45608 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:39:01,447 basehttp 520 52528 "OPTIONS /api/v1/users/login/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:39:02,761 basehttp 520 52528 "POST /api/v1/users/login/ HTTP/1.1" 200 847
+WARNING 2025-08-11 00:39:03,020 log 520 52528 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:39:03,021 basehttp 520 52528 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:39:03,025 log 520 52528 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:39:03,026 basehttp 520 52528 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:39:03,036 log 520 52528 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:39:03,038 basehttp 520 52528 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:39:03,044 log 520 42856 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:39:03,045 basehttp 520 42856 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:39:03,131 log 520 42856 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:39:03,133 log 520 52528 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:39:03,136 basehttp 520 42856 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:39:03,137 basehttp 520 52528 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:39:03,153 log 520 40464 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:39:03,156 log 520 52528 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:39:03,158 log 520 42856 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:39:03,161 basehttp 520 40464 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:39:03,163 basehttp 520 52528 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:39:03,164 basehttp 520 42856 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:39:03,207 log 520 52528 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:39:03,210 basehttp 520 52528 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:39:45,048 log 520 36700 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:39:45,049 basehttp 520 36700 "POST /api/v1/users/register/ HTTP/1.1" 400 82
+WARNING 2025-08-11 00:39:55,437 log 520 30396 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:39:55,437 basehttp 520 30396 "POST /api/v1/users/register/ HTTP/1.1" 400 82
+INFO 2025-08-11 00:40:34,071 basehttp 520 14520 "POST /api/v1/users/register/ HTTP/1.1" 201 856
+WARNING 2025-08-11 00:40:34,284 log 520 14520 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:40:34,286 basehttp 520 14520 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:40:34,293 log 520 14520 Unauthorized: /api/v1/users/profile/
+WARNING 2025-08-11 00:40:34,294 basehttp 520 14520 "GET /api/v1/users/profile/ HTTP/1.1" 401 183
+WARNING 2025-08-11 00:40:34,304 log 520 14520 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:40:34,305 basehttp 520 14520 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:40:34,308 log 520 27836 Unauthorized: /api/v1/users/token/refresh/
+WARNING 2025-08-11 00:40:34,310 basehttp 520 27836 "POST /api/v1/users/token/refresh/ HTTP/1.1" 401 65
+WARNING 2025-08-11 00:40:34,406 log 520 27836 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:40:34,408 log 520 14520 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:40:34,409 basehttp 520 27836 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:40:34,409 basehttp 520 14520 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:40:34,415 log 520 27836 Unauthorized: /api/v1/tasks/
+WARNING 2025-08-11 00:40:34,417 log 520 14520 Unauthorized: /api/v1/tasks/statistics/
+WARNING 2025-08-11 00:40:34,417 basehttp 520 27836 "GET /api/v1/tasks/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:40:34,438 log 520 18468 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:40:34,439 basehttp 520 14520 "GET /api/v1/tasks/statistics/ HTTP/1.1" 401 58
+WARNING 2025-08-11 00:40:34,442 basehttp 520 18468 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:40:34,461 log 520 14520 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:40:34,464 basehttp 520 14520 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:44:02,185 autoreload 520 7536 C:\Users\Hp\TaskManagement\backend\core\settings.py changed, reloading.
+INFO 2025-08-11 00:44:04,826 autoreload 10196 13580 Watching for file changes with StatReloader
+INFO 2025-08-11 00:44:19,011 autoreload 10196 13580 C:\Users\Hp\TaskManagement\backend\apps\users\views.py changed, reloading.
+INFO 2025-08-11 00:44:20,918 autoreload 18196 49240 Watching for file changes with StatReloader
+INFO 2025-08-11 00:45:01,739 autoreload 18196 49240 C:\Users\Hp\TaskManagement\backend\apps\users\views.py changed, reloading.
+INFO 2025-08-11 00:45:04,855 autoreload 19836 40936 Watching for file changes with StatReloader
+INFO 2025-08-11 00:45:32,466 basehttp 19836 40584 "POST /api/v1/users/login/ HTTP/1.1" 200 855
+INFO 2025-08-11 00:45:32,904 basehttp 19836 40584 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+INFO 2025-08-11 00:45:32,990 basehttp 19836 51320 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:45:32,990 basehttp 19836 31916 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:45:32,994 basehttp 19836 4152 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:45:33,004 basehttp 19836 33200 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:45:33,006 basehttp 19836 51320 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:45:33,009 basehttp 19836 31916 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:45:33,037 log 19836 33200 Not Found: /api/v1/users/profile/statistics/
+INFO 2025-08-11 00:45:33,037 basehttp 19836 40584 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:45:33,038 basehttp 19836 33200 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:45:33,052 log 19836 40584 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:45:33,054 basehttp 19836 40584 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:45:33,122 basehttp 19836 4152 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:45:33,223 basehttp 19836 4152 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:45:37,262 ai_processor 19836 23408 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:45:37,317 basehttp 19836 23408 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 00:45:41,487 ai_processor 19836 23408 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:45:41,506 basehttp 19836 23408 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+INFO 2025-08-11 00:45:58,844 basehttp 19836 23408 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:45:58,870 log 19836 40584 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:45:58,871 basehttp 19836 40584 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:45:58,881 log 19836 33200 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:45:58,882 basehttp 19836 33200 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:45:59,025 basehttp 19836 23408 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:45:59,090 basehttp 19836 23408 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:46:02,469 basehttp 19836 23408 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:46:02,493 log 19836 40584 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:02,494 basehttp 19836 40584 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:46:02,508 log 19836 40584 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:02,508 basehttp 19836 40584 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:46:02,570 basehttp 19836 33200 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:46:02,634 basehttp 19836 33200 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:46:03,020 ai_processor 19836 4152 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:46:03,048 basehttp 19836 4152 - Broken pipe from ('127.0.0.1', 56941)
+INFO 2025-08-11 00:46:06,516 basehttp 19836 33200 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:46:06,538 log 19836 31916 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:06,539 basehttp 19836 31916 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:46:06,547 log 19836 51320 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:06,547 basehttp 19836 51320 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:46:06,610 basehttp 19836 40584 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:46:06,650 ai_processor 19836 23408 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:46:06,679 basehttp 19836 23408 - Broken pipe from ('127.0.0.1', 56943)
+INFO 2025-08-11 00:46:06,686 basehttp 19836 40584 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:46:10,122 basehttp 19836 40584 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:46:10,146 log 19836 31916 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:10,146 basehttp 19836 31916 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:46:10,157 log 19836 31916 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:10,159 basehttp 19836 31916 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:46:10,225 basehttp 19836 51320 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:46:10,290 basehttp 19836 51320 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:46:10,796 ai_processor 19836 33200 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:46:10,826 basehttp 19836 33200 - Broken pipe from ('127.0.0.1', 56942)
+WARNING 2025-08-11 00:46:14,376 ai_processor 19836 40584 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:46:14,402 basehttp 19836 40584 - Broken pipe from ('127.0.0.1', 56929)
+INFO 2025-08-11 00:46:15,722 basehttp 19836 51320 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:46:15,749 log 19836 51756 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:15,750 basehttp 19836 51756 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:46:15,769 log 19836 51756 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:46:15,770 basehttp 19836 51756 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:46:15,837 basehttp 19836 51320 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:46:15,914 basehttp 19836 51320 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:46:19,955 ai_processor 19836 31916 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:46:19,979 basehttp 19836 31916 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 00:46:24,145 ai_processor 19836 31916 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:46:24,165 basehttp 19836 31916 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+INFO 2025-08-11 00:49:48,439 basehttp 19836 25104 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 00:49:48,478 log 19836 7680 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:49:48,480 basehttp 19836 7680 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:49:48,490 log 19836 7680 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:49:48,492 basehttp 19836 7680 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:49:48,564 basehttp 19836 25104 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:49:48,730 basehttp 19836 25104 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:49:52,662 ai_processor 19836 7200 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:49:52,706 basehttp 19836 7200 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 00:49:56,967 ai_processor 19836 7200 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:49:56,987 basehttp 19836 7200 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+INFO 2025-08-11 00:50:13,033 autoreload 41048 51392 Watching for file changes with StatReloader
+INFO 2025-08-11 00:51:07,176 autoreload 34012 43796 Watching for file changes with StatReloader
+INFO 2025-08-11 00:51:59,498 basehttp 34012 28756 "OPTIONS /api/v1/users/register/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:51:59,710 log 34012 28756 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:51:59,711 basehttp 34012 28756 "POST /api/v1/users/register/ HTTP/1.1" 400 150
+WARNING 2025-08-11 00:56:00,442 log 34012 40168 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:56:00,446 basehttp 34012 40168 "POST /api/v1/users/register/ HTTP/1.1" 400 101
+WARNING 2025-08-11 00:56:12,375 log 34012 40168 Bad Request: /api/v1/users/register/
+WARNING 2025-08-11 00:56:12,376 basehttp 34012 40168 "POST /api/v1/users/register/ HTTP/1.1" 400 101
+INFO 2025-08-11 00:57:09,628 basehttp 34012 26272 "POST /api/v1/users/register/ HTTP/1.1" 201 829
+INFO 2025-08-11 00:57:11,174 basehttp 34012 26272 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:57:11,179 basehttp 34012 26272 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:57:11,344 basehttp 34012 26272 "GET /api/v1/users/profile/ HTTP/1.1" 200 286
+INFO 2025-08-11 00:57:11,418 basehttp 34012 52528 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:57:11,421 basehttp 34012 13124 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:57:11,423 basehttp 34012 52528 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:57:11,444 basehttp 34012 13124 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 00:57:11,444 basehttp 34012 48412 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+WARNING 2025-08-11 00:57:11,521 log 34012 52528 Not Found: /api/v1/users/profile/statistics/
+INFO 2025-08-11 00:57:11,522 basehttp 34012 26272 "GET /api/v1/users/profile/ HTTP/1.1" 200 286
+WARNING 2025-08-11 00:57:11,523 basehttp 34012 52528 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:57:11,534 log 34012 26272 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:57:11,572 basehttp 34012 26272 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:57:11,592 basehttp 34012 48876 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:57:11,704 basehttp 34012 48876 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:57:15,753 ai_processor 34012 1956 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:57:15,804 basehttp 34012 1956 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 00:57:19,979 ai_processor 34012 1956 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:57:20,003 basehttp 34012 1956 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+INFO 2025-08-11 00:58:33,209 basehttp 34012 18664 "GET /api/v1/users/profile/ HTTP/1.1" 200 286
+WARNING 2025-08-11 00:58:33,361 log 34012 42872 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:58:33,365 basehttp 34012 42872 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 00:58:33,402 log 34012 42872 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 00:58:33,412 basehttp 34012 42872 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 00:58:33,506 basehttp 34012 18664 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 00:58:33,645 basehttp 34012 18664 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 00:58:37,568 ai_processor 34012 6888 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:58:37,628 basehttp 34012 6888 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 00:58:41,856 ai_processor 34012 6888 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 00:58:41,890 basehttp 34012 6888 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+INFO 2025-08-11 14:45:51,242 autoreload 22832 24988 Watching for file changes with StatReloader
+INFO 2025-08-11 14:47:11,646 autoreload 35548 36252 Watching for file changes with StatReloader
+INFO 2025-08-11 14:48:24,772 basehttp 22832 1100 "OPTIONS /api/v1/users/login/ HTTP/1.1" 200 0
+WARNING 2025-08-11 14:48:24,965 log 22832 1100 Unauthorized: /api/v1/users/login/
+WARNING 2025-08-11 14:48:24,967 basehttp 22832 1100 "POST /api/v1/users/login/ HTTP/1.1" 401 183
+INFO 2025-08-11 14:48:24,982 basehttp 22832 1100 "OPTIONS /api/v1/users/token/refresh/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:25,006 basehttp 22832 1100 "POST /api/v1/users/token/refresh/ HTTP/1.1" 200 483
+INFO 2025-08-11 14:48:27,822 basehttp 22832 1100 "POST /api/v1/users/login/ HTTP/1.1" 200 855
+INFO 2025-08-11 14:48:29,218 basehttp 22832 1100 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,220 basehttp 22832 50216 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,340 basehttp 22832 50216 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+INFO 2025-08-11 14:48:29,396 basehttp 22832 1100 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,410 basehttp 22832 1100 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,410 basehttp 22832 51664 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,410 basehttp 22832 11548 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,410 basehttp 22832 35648 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,428 basehttp 22832 16560 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 14:48:29,492 basehttp 22832 50216 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 14:48:29,573 log 22832 35648 Not Found: /api/v1/users/profile/statistics/
+INFO 2025-08-11 14:48:29,576 basehttp 22832 1100 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 14:48:29,578 basehttp 22832 35648 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 14:48:29,604 log 22832 50216 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 14:48:29,608 basehttp 22832 50216 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 14:48:29,724 basehttp 22832 1100 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 14:48:33,730 ai_processor 22832 51664 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 14:48:33,803 basehttp 22832 51664 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 14:48:37,990 ai_processor 22832 51664 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 14:48:38,049 basehttp 22832 51664 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+INFO 2025-08-11 18:07:45,514 autoreload 35336 50976 Watching for file changes with StatReloader
+INFO 2025-08-11 18:08:26,853 basehttp 35336 40632 "OPTIONS /api/v1/users/login/ HTTP/1.1" 200 0
+WARNING 2025-08-11 18:08:26,903 log 35336 40632 Unauthorized: /api/v1/users/login/
+WARNING 2025-08-11 18:08:26,904 basehttp 35336 40632 "POST /api/v1/users/login/ HTTP/1.1" 401 183
+INFO 2025-08-11 18:08:26,912 basehttp 35336 40632 "OPTIONS /api/v1/users/token/refresh/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:26,921 basehttp 35336 40632 "POST /api/v1/users/token/refresh/ HTTP/1.1" 200 483
+INFO 2025-08-11 18:08:28,184 basehttp 35336 40632 "POST /api/v1/users/login/ HTTP/1.1" 200 855
+INFO 2025-08-11 18:08:28,901 basehttp 35336 40632 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,903 basehttp 35336 5348 "OPTIONS /api/v1/users/profile/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,960 basehttp 35336 5348 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+INFO 2025-08-11 18:08:28,984 basehttp 35336 40632 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,990 basehttp 35336 23672 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,996 basehttp 35336 16712 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,996 basehttp 35336 40632 "OPTIONS /api/v1/tasks/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,997 basehttp 35336 11728 "OPTIONS /api/v1/users/profile/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:28,997 basehttp 35336 48008 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:08:29,034 basehttp 35336 5348 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+WARNING 2025-08-11 18:08:29,057 log 35336 40632 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 18:08:29,058 basehttp 35336 40632 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+WARNING 2025-08-11 18:08:29,065 log 35336 5348 Not Found: /api/v1/users/profile/statistics/
+WARNING 2025-08-11 18:08:29,069 basehttp 35336 5348 "GET /api/v1/users/profile/statistics/ HTTP/1.1" 404 5549
+INFO 2025-08-11 18:08:29,080 basehttp 35336 23672 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 18:08:29,147 basehttp 35336 23672 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+WARNING 2025-08-11 18:08:33,199 ai_processor 35336 48008 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 18:08:33,233 basehttp 35336 48008 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 18:08:37,346 ai_processor 35336 48008 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 18:08:37,370 basehttp 35336 48008 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 18:12:41,468 log 35336 52352 Unauthorized: /api/v1/users/statistics/
+WARNING 2025-08-11 18:12:41,476 basehttp 35336 52352 "GET /api/v1/users/statistics/ HTTP/1.1" 401 183
+INFO 2025-08-11 18:12:49,776 basehttp 35336 52352 "POST /api/v1/users/token/ HTTP/1.1" 200 483
+WARNING 2025-08-11 18:13:38,909 log 35336 52352 Unauthorized: /api/v1/users/statistics/
+WARNING 2025-08-11 18:13:38,909 basehttp 35336 52352 "GET /api/v1/users/statistics/ HTTP/1.1" 401 58
+INFO 2025-08-11 18:22:33,005 basehttp 35336 52388 "GET /api/v1/users/profile/ HTTP/1.1" 200 324
+INFO 2025-08-11 18:22:33,088 basehttp 35336 52388 "OPTIONS /api/v1/users/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:22:33,099 basehttp 35336 3680 "OPTIONS /api/v1/users/statistics/ HTTP/1.1" 200 0
+INFO 2025-08-11 18:22:33,230 basehttp 35336 12192 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 18:22:33,246 basehttp 35336 52388 "GET /api/v1/users/statistics/ HTTP/1.1" 200 75
+INFO 2025-08-11 18:22:33,336 basehttp 35336 12192 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2025-08-11 18:22:33,336 basehttp 35336 52388 "GET /api/v1/users/statistics/ HTTP/1.1" 200 75
+WARNING 2025-08-11 18:22:37,363 ai_processor 35336 24892 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 18:22:37,418 basehttp 35336 24892 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+WARNING 2025-08-11 18:22:41,582 ai_processor 35336 24892 LM Studio is not available. AI features will be limited.
+INFO 2025-08-11 18:22:41,614 basehttp 35336 24892 "GET /api/v1/tasks/statistics/ HTTP/1.1" 200 233
+ERROR 2025-08-11 18:23:18,014 log 35336 48628 Internal Server Error: /api/v1/tasks/
+Traceback (most recent call last):
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\generics.py", line 246, in post
+    return self.create(request, *args, **kwargs)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\mixins.py", line 18, in create
+    serializer.is_valid(raise_exception=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 444, in run_validation
+    value = self.to_internal_value(data)
+  File "C:\Users\Hp\TaskManagement\backend\venv\Lib\site-packages\rest_framework\serializers.py", line 503, in to_internal_value
+    validated_value = validate_method(validated_value)
+  File "C:\Users\Hp\TaskManagement\backend\apps\tasks\serializers.py", line 70, in validate_deadline
+    if value and value <= timezone.now():
+                          ^^^^^^^^
+NameError: name 'timezone' is not defined
+ERROR 2025-08-11 18:23:18,043 basehttp 35336 48628 "POST /api/v1/tasks/ HTTP/1.1" 500 133702
